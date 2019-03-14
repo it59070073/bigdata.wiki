@@ -14,7 +14,7 @@
 `root@hadoop-docker:~# docker images` <br>
 `root@hadoop-docker:~# docker run -v /root:/mnt --hostname=quickstart.cloudera --privileged=true -t -i -p 8888:8888 -p 8880:8880 -p 9092:9092 -p 2181:2181 -p 11122:11122 cloudera/quickstart /usr/bin/docker-quickstart `
 
-## จากนั้น
+## เวลาเปิด hue
 
 มึงไปเอา external IP แล้วต่อด้วย 8888  ex. 22.333.444.555:8888
 
@@ -43,7 +43,7 @@
 
 `root@hadoop-docker:~# docker attach [container id]`
 
-# Steps to stop all services
+## Steps to stop all services
 
 1. Install nano command  `[root@quickstart /]# yum install nano`
 2. Create stop-services.sh `[root@quickstart /]# nano stop-services.sh`
