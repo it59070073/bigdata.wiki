@@ -1,5 +1,3 @@
-# Week 2
-
 ## Update OS (Ubuntu)
 
 `pin@hadoop-docker:~$ sudo su -` <br>
