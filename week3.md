@@ -22,3 +22,8 @@
 
 ### delete the file
 `[root@quickstart /]# hdfs dfs -rm /user/cloudera/rawdata/201402_trip_data.csv`
+
+
+## เรียกดูข้อมูล แบบ list
+`ls -la`
+`ls -l` 
