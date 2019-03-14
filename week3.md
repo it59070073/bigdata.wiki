@@ -4,6 +4,7 @@
 2. เข้า ssh ของแต่ละอัน
 
 ***
+### Connect to the instance
 * sudo -i 
 * passwd[enter]
 * nano /etc/ssh/sshd_config
