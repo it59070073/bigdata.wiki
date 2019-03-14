@@ -3,4 +3,5 @@
 [week3](https://github.com/it59070073/bigdata/wiki/week3)<br>
 [week4](https://github.com/it59070073/bigdata/wiki/week-4)<br>
 [jen1](https://github.com/it59070073/bigdata/wiki/jen1)<br>
-[jen2](https://github.com/it59070073/bigdata/wiki/jen2)
+[jen2](https://github.com/it59070073/bigdata/wiki/jen2)<br>
+[ploy](https://github.com/it59070073/bigdata/wiki/ploy)
