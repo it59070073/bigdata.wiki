@@ -29,6 +29,6 @@
 
 # hadoop to mysql
 
-`wget https://s3.amazonaws.com/imcbucket/data/country.txt` <br><br>
-`hadoop fs -put "ชื่อไฟล์" /user/cloudera/input/` <br><br>
-`sqoop export --connect jdbc:mysql://mysqlServer/"ชื่อฐานข้อมูล" --username root --password itkmitl --table country_tbl --export-dir /user/cloudera/input/"ชื่อไฟล์"` <br><br>
+`[root@quickstart /]# wget https://s3.amazonaws.com/imcbucket/data/country.txt` <br><br>
+`[root@quickstart /]# hadoop fs -put "ชื่อไฟล์" /user/cloudera/input/` <br><br>
+`[root@quickstart /]# sqoop export --connect jdbc:mysql://mysqlServer/"ชื่อฐานข้อมูล" --username root --password itkmitl --table country_tbl --export-dir /user/cloudera/input/"ชื่อไฟล์"` <br><br>
