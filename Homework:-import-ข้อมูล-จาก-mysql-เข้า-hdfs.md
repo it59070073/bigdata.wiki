@@ -1,6 +1,6 @@
 g59070073@hadoop-docker:~$ sudo -i
 
-> root@hadoop-docker:~# docker ps -a
+'root@hadoop-docker:~# docker ps -a'
 
 root@hadoop-docker:~# docker rm -f c6b53a19da53
 c6b53a19da53
