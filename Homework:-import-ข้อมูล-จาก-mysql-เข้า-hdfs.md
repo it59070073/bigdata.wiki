@@ -1,14 +1,14 @@
-g59070073@hadoop-docker:~$ sudo -i
+`g59070073@hadoop-docker:~$ sudo -i`
 
-root@hadoop-docker:~# docker ps -a
+`root@hadoop-docker:~# docker ps -a`
 
-root@hadoop-docker:~# docker rm -f c6b53a19da53
+`root@hadoop-docker:~# docker rm -f c6b53a19da53`
 c6b53a19da53
 
-root@hadoop-docker:~# docker rm -f 2cbf3a5cbf71
+`root@hadoop-docker:~# docker rm -f 2cbf3a5cbf71`
 2cbf3a5cbf71
 
-root@hadoop-docker:~# docker run --name mysqlServer -e MYSQL_ROOT_PASSWORD=itkmitl -p 3306:3306 -d mysql:5.6.40
+`root@hadoop-docker:~# docker run --name mysqlServer -e MYSQL_ROOT_PASSWORD=itkmitl -p 3306:3306 -d mysql:5.6.40`
 
 root@hadoop-docker:~# docker run --hostname=quickstart.cloudera --privileged=true --link mysqlServer:mysqldb -t -i -p 8888:8888 cloudera/quickstart /usr/bin/docker-quickstart
 
