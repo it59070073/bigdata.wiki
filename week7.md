@@ -14,6 +14,8 @@
 
 ## Importing data from MySQL to HDFS
 
+
+
 `[root@quickstart /]# sqoop import --connect jdbc:mysql://mysqlServer/itkmitl_db --username root --password itkmitl --table country_tbl --target-dir /user/cloudera/testtable -m 1` <br><br>
 
 ## Importing data from MySQL to HBase
@@ -26,3 +28,7 @@
 
 
 # hadoop to mysql
+
+`wget https://s3.amazonaws.com/imcbucket/data/country.txt` <br><br>
+`hadoop fs -put "ชื่อไฟล์" /user/cloudera/input/` <br><br>
+`sqoop export --connect jdbc:mysql://mysqlServer/"ชื่อฐานข้อมูล" --username root --password itkmitl --table country_tbl --export-dir /user/cloudera/input/"ชื่อไฟล์"` <br><br>
