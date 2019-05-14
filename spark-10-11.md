@@ -1,0 +1,3 @@
+## Launch Dataproc using gcloud command with Jupyter Notebook
+
+gcloud dataproc clusters create datascience  --zone us-central1-a  --master-machine-type=n1-standard-2 --worker-machine-type=n1-standard-2 --initialization-actions gs://dataproc-initialization-actions/jupyter/jupyter.sh 
