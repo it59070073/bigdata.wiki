@@ -25,4 +25,4 @@
 `[root@quickstart /]# sqoop import --connect jdbc:mysql://mysqlServer/itkmitl_db --username root --password itkmitl --table country_tbl --hive-import --hive-table country -m 1` <br><br>
 
 
-## Docker Installation
+## Export
