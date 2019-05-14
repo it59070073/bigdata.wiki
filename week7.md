@@ -1,1 +1,15 @@
-xfg
+# mysql to Hadoop 
+
+## Running MySQL Docker
+
+`root@hadoop-docker:~# docker pull mysql:5.6.40` <br>
+`root@hadoop-docker:~# docker run --name mysqlServer -e MYSQL_ROOT_PASSWORD=itkmitl -p 3306:3306 -d mysql:5.6.40` <br>
+`root@hadoop-docker:~# docker exec -it mysqlServer bash` <br>
+`root@cc1ba2adc864:/# mysql -uroot -p"itkmitl"` <br>
+`` <br>
+`` <br>
+`` <br>
+`` <br>
+
+
+## Docker Installation
