@@ -7,13 +7,22 @@
 `root@hadoop-docker:~# docker exec -it mysqlServer bash` <br><br>
 `root@cc1ba2adc864:/# mysql -uroot -p"itkmitl"` <br><br>
 
-##docker linking to the mysql docker
+## docker linking to the mysql docker
 
 `root@hadoop-docker:~# docker run --hostname=quickstart.cloudera --privileged=true --link mysqlServer:mysqldb -t -i 
--p 8888:8888 cloudera/quickstart /usr/bin/docker-quickstart` <br>
-`` <br>
-`` <br>
-`` <br>
+-p 8888:8888 cloudera/quickstart /usr/bin/docker-quickstart` <br><br>
+
+## Importing data from MySQL to HDFS
+
+`[root@quickstart /]# sqoop import --connect jdbc:mysql://mysqlServer/itkmitl_db --username root --password itkmitl --table country_tbl --target-dir /user/cloudera/testtable -m 1` <br><br>
+
+## Importing data from MySQL to HBase
+
+`[root@quickstart /]# sqoop import --connect jdbc:mysql://mysqlServer/itkmitl_db --username root --password itkmitl --table country_tbl --hbase-table country --column-family hbase_country_cf --hbase-row-key id --hbase-create-table -m 1` <br><br>
+
+## Importing data from MySQL to Hive Table
+
+`[root@quickstart /]# sqoop import --connect jdbc:mysql://mysqlServer/itkmitl_db --username root --password itkmitl --table country_tbl --hive-import --hive-table country -m 1` <br><br>
 
 
 ## Docker Installation
