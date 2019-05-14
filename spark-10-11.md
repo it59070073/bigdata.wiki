@@ -7,3 +7,5 @@ shell >> `gcloud dataproc clusters create datascience  --zone us-central1-a  --m
 https://spark.apache.org/docs/latest/api/java/org/apache/spark/sql/functions.html
 
 https://spark.apache.org/docs/latest/rdd-programming-guide.html
+
+https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/
