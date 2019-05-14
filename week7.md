@@ -1,5 +1,5 @@
 # mysql to Hadoop 
-
+***
 ## Running MySQL Docker
 
 `root@hadoop-docker:~# docker pull mysql:5.6.40` <br><br>
