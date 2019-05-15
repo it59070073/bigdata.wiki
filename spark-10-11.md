@@ -27,6 +27,6 @@ cp /usr/lib/hive/conf/hive-site.xml /usr/lib/spark/conf/
 
 pyspark
 
-`>>> sqlContext = HiveContext(sc)`
-`>>> result = sqlContext.sql("SELECT * FROM orders")`
+`>>> sqlContext = HiveContext(sc)` <br>
+`>>> result = sqlContext.sql("SELECT * FROM orders")` <br>
 `>>> result.show()`
