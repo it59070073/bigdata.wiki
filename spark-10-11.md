@@ -9,3 +9,24 @@ https://spark.apache.org/docs/latest/api/java/org/apache/spark/sql/functions.htm
 https://spark.apache.org/docs/latest/rdd-programming-guide.html
 
 https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/
+
+
+data frame api
+- filter
+- show()
+- drop()
+- printSchema
+- sort
+- orderby
+- groupby
+
+
+sqoop import --connect "jdbc:mysql://quickstart.cloudera:3306/retail_db" --username root --password cloudera --table orders --hive-import --hive-overwrite --create-hive-table -m1 
+
+cp /usr/lib/hive/conf/hive-site.xml /usr/lib/spark/conf/
+
+pyspark
+
+>>> sqlContext = HiveContext(sc)
+>>> result = sqlContext.sql("SELECT * FROM orders")
+>>> result.show()
